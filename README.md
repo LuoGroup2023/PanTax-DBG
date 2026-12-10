@@ -48,12 +48,10 @@ conda create -n pantaxdbg_env pantax-dbg \
 
 conda activate pantaxdbg_env
 
-export PATH="$CONDA_PREFIX/libexec/pantax-dbg:$PATH"
-
 pantax-dbg -h
 ```
 
-The Conda package provides the PanTax-DBG command-line interface and its runtime dependencies. After activating the environment, run the `export PATH` line before `pantax-dbg build-custom` so it can locate the bundled database builder. You can run `pantax-dbg -h` immediately after activation.
+The Conda package provides the PanTax-DBG command-line interface and its runtime dependencies. After activating the environment, run `pantax-dbg -h` to check the installation. `pantax-dbg build-custom` locates its bundled database builder automatically.
 
 ### Install the current GitHub revision
 

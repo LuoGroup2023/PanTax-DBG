@@ -44,8 +44,9 @@ def parse_strain_from_tre(tre_file: str, out_path: str):
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8") as out:
         out.write("strain_taxid\tabundance\n")
+        # Match the five-decimal strain input used for historical cohort profiling.
         for sid, abund in items:
-            out.write(f"{sid}\t{abund:.10g}\n")
+            out.write(f"{sid}\t{abund:.5f}\n")
 
     print(f"[PanTax-DBG] Parsed {len(items)} strain rows -> {out_path}")
     return str(out_path)
