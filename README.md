@@ -1,8 +1,12 @@
 # PanTax-DBG: species- and strain-level profiling for paired-end short-read metagenomes
 
-[![GitHub release](https://img.shields.io/github/v/release/LuoGroup2023/PanTax-DBG)](https://github.com/LuoGroup2023/PanTax-DBG/releases)
+[![BioConda Install](https://img.shields.io/conda/dn/bioconda/pantax-dbg.svg?style=flag&label=BioConda%20install)](https://anaconda.org/bioconda/pantax-dbg)
 [![Bioconda](https://img.shields.io/conda/vn/bioconda/pantax-dbg.svg)](https://anaconda.org/bioconda/pantax-dbg)
-[![License](https://img.shields.io/github/license/LuoGroup2023/PanTax-DBG)](LICENSE)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/LuoGroup2023/PanTax-DBG)](https://github.com/LuoGroup2023/PanTax-DBG/releases/)
+[![License](https://img.shields.io/github/license/LuoGroup2023/PanTax-DBG)](https://www.gnu.org/)
+[![GitHub Downloads](https://img.shields.io/github/downloads/LuoGroup2023/PanTax-DBG/total.svg?style=social&logo=github&label=Download)](https://github.com/LuoGroup2023/PanTax-DBG/releases)
+[![GitHub stars](https://img.shields.io/github/stars/LuoGroup2023/PanTax-DBG?color=yellow)](https://github.com/LuoGroup2023/PanTax-DBG/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/LuoGroup2023/PanTax-DBG?color=lightblue&label=fork)](https://github.com/LuoGroup2023/PanTax-DBG/network/members) 
 
 **PanTax-DBG** is a metagenomic profiler for estimating **species-level** and **strain-level** relative abundance from **paired-end short-read sequencing data**. It combines high-recall taxonomic candidate screening with colored compacted de Bruijn graph (ccDBG) refinement, enabling profiling across low- to high-abundance microbial signals.
 
